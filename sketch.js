@@ -4,10 +4,6 @@ function setup() {
   rectMode(CENTER);
   noFill();
   document.getElementById('saveBtn').onclick = () => saveCanvas('my-mandala', 'png');
-  document.getElementById('shareBtn').onclick = () => {
-    const msg = encodeURIComponent(`「${document.getElementById('wordInput').value}」の万華鏡を作りました！ #言葉の万華鏡`);
-    window.open(`https://x.com/intent/tweet?text=${msg}&url=${encodeURIComponent(location.href)}`);
-  };
 }
 
 function draw() {
@@ -42,8 +38,6 @@ function draw() {
     }
   }
 }
-
-function windowResized() { resizeCanvas(windowWidth, windowHeight); }
 
 function windowResized() {
   resizeCanvas(windowWidth, windowHeight);
